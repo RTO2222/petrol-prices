@@ -9,7 +9,7 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-11-29. 30 stations._
+_Last checked: 2026-11-30. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
@@ -17,15 +17,16 @@ _Last checked: 2026-11-29. 30 stations._
 | Asda Grosvenor Express Petrol | SK1 3UA | 153.9p | Esso | Wellington New Road, Stockport | 2026-11-27 |
 | Asda Stockport Express Petrol | SK2 7NR | 153.9p | Asda | 297-309 Buxton Road, Stockport | 2026-11-26 |
 | MFG Red Lion | SK8 2AJ | 153.9p | Esso | 83A Stockport Road, Cheadle | 2026-11-27 |
+| Sainsburys Cheadle | SK8 3BB | 153.9p | Sainsburys | Wilmslow Road, Cheadle | 2026-11-29 |
+| Sainsburys Hazel Grove | SK7 4AW | 153.9p | Sainsburys | London Road, Hazel Grove, Stockport | 2026-11-29 |
 | Asda Great Moor Express Petrol | SK2 6HA | 154.9p | Esso | 172-6 Buxton Road, Stockport | 2026-11-27 |
 | MFG Civic Centre | M22 5RG | 154.9p | BP | Rowlands Way, Manchester | 2026-11-27 |
 | MFG Hall Street | SK1 4DA | 154.9p | Shell | Hall Street, Offerton, Stockport | 2026-11-28 |
-| Sainsburys Hazel Grove | SK7 4AW | 154.9p | Sainsburys | London Road, Hazel Grove, Stockport | 2026-11-26 |
 | Tgc - Styal Road | M22 5WX | 154.9p | Shell | Styal Road, Manchester | 2026-11-28 |
 | MFG Bramhall | SK7 2BE | 155.9p | Shell | Ack Lane, Bramhall, Stockport | 2026-11-27 |
-| Sainsburys Cheadle | SK8 3BB | 155.9p | Sainsburys | Wilmslow Road, Cheadle | 2026-11-26 |
 | The Tower Garage Ltd | SK9 7QB | 155.9p | The Tower Garage Ltd | Highams, Tower Buildings, Wilmslow Road, Alderley Edge, Sk9 7Qb, Alderley Edge | 2026-11-27 |
 | BP Offerton green service station | SK2 5AU | 156.9p | BP | Offerton green service station, Marple road, Stockport | 2026-11-27 |
+| Cheadle Hulme SF Connect | SK8 7JL | 156.9p | BP | Church Road, Cheadle Hulme | 2026-11-29 |
 | Hazel Grove Esso Express | SK7 6DT | 156.9p | Esso | 99 Macclesfield Road, Stockport | 2026-11-27 |
 | Airport City SF Connect | WA15 0AF | 157.9p | BP | 2B Sunbank Lane, Manchester | 2026-11-28 |
 | Asda Altrincham Road Express Petrol | SK9 5NN | 157.9p | Texaco | Altrincham Road, Wilmslow | 2026-11-26 |
@@ -33,7 +34,6 @@ _Last checked: 2026-11-29. 30 stations._
 | Asda Royle Green Express Petrol | M22 4SY | 157.9p | BP | Longley Lane, Manchester | 2026-11-27 |
 | Asda Wilmslow Express Petrol | SK9 5EH | 157.9p | Asda | Hawthorne Street, Wilmslow | 2026-11-20 |
 | Bramhall Esso Express | SK7 1JR | 157.9p | Esso | 37-41 Woodford Rd, Stockport | 2026-11-26 |
-| Cheadle Hulme SF Connect | SK8 7JL | 157.9p | BP | Church Road, Cheadle Hulme | 2026-11-27 |
 | Rontec St Hildas | M22 4FW | 157.9p | Esso | Palatine Road, Manchester | 2026-11-26 |
 | Wilmslow Handforth Extra - Petrol Filling Station | SK9 3PA | 157.9p | Tesco | Tesco Stores Ltd, Kiln Croft Lane, Handforth, Wilmslow | 2026-11-24 |
 | Wilmslow SF Connect | SK9 1HT | 159.9p | BP | Alderley Road, Wilmslow | 2026-11-20 |
