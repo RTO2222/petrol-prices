@@ -1,9 +1,7 @@
 name: Weekly petrol prices
 
 on:
-  schedule:
-    # Sundays at 23:23 UTC (23:23 GMT in winter, 00:23 Monday BST in summer)
-    - cron: "23 23 * * 0"
+  # The daily schedule moved to n8n on the home server; this is the manual backup.
   workflow_dispatch:
 
 permissions:
@@ -30,6 +28,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Weekly petrol prices $(date -u +%F)"
+            git commit -m "Petrol prices $(date -u +%F)"
             git push
           fi
