@@ -9,7 +9,7 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-17. 30 stations._
+_Last checked: 2026-12-18. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
@@ -25,11 +25,11 @@ _Last checked: 2026-12-17. 30 stations._
 | Asda Hazel Grove Express Petrol | SK7 6AF | 147.9p | BP | Buxton Road, Stockport | 2026-12-16 |
 | Asda Royle Green Express Petrol | M22 4SY | 147.9p | BP | Longley Lane, Manchester | 2026-12-11 |
 | Hazel Grove Esso Express | SK7 6DT | 147.9p | Esso | 99 Macclesfield Road, Stockport | 2026-12-15 |
+| MFG Hall Street | SK1 4DA | 147.9p | Shell | Hall Street, Offerton, Stockport | 2026-12-18 |
 | Rontec St Hildas | M22 4FW | 147.9p | Esso | Palatine Road, Manchester | 2026-12-08 |
 | Asda Great Moor Express Petrol | SK2 6HA | 148.9p | Esso | 172-6 Buxton Road, Stockport | 2026-12-16 |
 | Asda Grosvenor Express Petrol | SK1 3UA | 148.9p | Esso | Wellington New Road, Stockport | 2026-12-16 |
 | MFG Civic Centre | M22 5RG | 148.9p | BP | Rowlands Way, Manchester | 2026-12-16 |
-| MFG Hall Street | SK1 4DA | 148.9p | Shell | Hall Street, Offerton, Stockport | 2026-12-17 |
 | Tgc - Styal Road | M22 5WX | 148.9p | Shell | Styal Road, Manchester | 2026-12-17 |
 | Asda Wilmslow Express Petrol | SK9 5EH | 149.9p | Asda | Hawthorne Street, Wilmslow | 2026-12-16 |
 | BP Offerton green service station | SK2 5AU | 149.9p | BP | Offerton green service station, Marple road, Stockport | 2026-12-10 |
