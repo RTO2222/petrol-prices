@@ -9,7 +9,7 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-20. 30 stations._
+_Last checked: 2026-12-21. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@ _Last checked: 2026-12-20. 30 stations._
 | Asda Great Moor Express Petrol | SK2 6HA | 148.9p | Esso | 172-6 Buxton Road, Stockport | 2026-12-16 |
 | Asda Grosvenor Express Petrol | SK1 3UA | 148.9p | Esso | Wellington New Road, Stockport | 2026-12-16 |
 | BP Offerton green service station | SK2 5AU | 148.9p | BP | Offerton green service station, Marple road, Stockport | 2026-12-18 |
+| Airport City SF Connect | WA15 0AF | 149.9p | BP | 2B Sunbank Lane, Manchester | 2026-12-20 |
 | Asda Wilmslow Express Petrol | SK9 5EH | 149.9p | Asda | Hawthorne Street, Wilmslow | 2026-12-16 |
 | The Tower Garage Ltd | SK9 7QB | 149.9p | The Tower Garage Ltd | Highams, Tower Buildings, Wilmslow Road, Alderley Edge, Sk9 7Qb, Alderley Edge | 2026-12-07 |
 | Wilmslow SF Connect | SK9 1HT | 149.9p | BP | Alderley Road, Wilmslow | 2026-12-18 |
 | Shell Dean Row | SK9 2LN | 150.9p | Shell | Adlington Road, Wilmslow | 2026-12-15 |
-| Airport City SF Connect | WA15 0AF | 151.9p | BP | 2B Sunbank Lane, Manchester | 2026-12-16 |
 | Asda Altrincham Road Express Petrol | SK9 5NN | 151.9p | Texaco | Altrincham Road, Wilmslow | 2026-12-08 |
 | Macclesfield Hibel Rd Superstore - Petrol Filling Station | SK10 2AB | 153.9p | Tesco | Hibel Rd, Macclesfield | 2026-12-10 |
 | Shell Little Waitrose Tytherington | SK10 2JJ | 153.9p | Shell | Manchester Road, Macclesfield | 2026-12-16 |
