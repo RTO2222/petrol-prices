@@ -9,40 +9,40 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-23. 30 stations._
+_Last checked: 2026-12-24. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
+| Asda Wilmslow Express Petrol | SK9 5EH | 141.9p | Asda | Hawthorne Street, Wilmslow | 2026-12-23 |
 | MFG Morrisons Cheadle Heath | SK3 0RL | 142.7p | Morrisons | Edgeley Road, Edgeley | 2026-12-14 |
+| Asda Stockport Express Petrol | SK2 7NR | 142.9p | Asda | 297-309 Buxton Road, Stockport | 2026-12-23 |
+| Wilmslow SF Connect | SK9 1HT | 142.9p | BP | Alderley Road, Wilmslow | 2026-12-23 |
 | Sainsburys Cheadle | SK8 3BB | 144.9p | Sainsburys | Wilmslow Road, Cheadle | 2026-12-17 |
 | Sainsburys Hazel Grove | SK7 4AW | 144.9p | Sainsburys | London Road, Hazel Grove, Stockport | 2026-12-22 |
-| Asda Stockport Express Petrol | SK2 7NR | 145.9p | Asda | 297-309 Buxton Road, Stockport | 2026-12-14 |
 | Bramhall Esso Express | SK7 1JR | 145.9p | Esso | 37-41 Woodford Rd, Stockport | 2026-12-22 |
 | MFG Bramhall | SK7 2BE | 145.9p | Shell | Ack Lane, Bramhall, Stockport | 2026-12-18 |
 | MFG Red Lion | SK8 2AJ | 145.9p | Esso | 83A Stockport Road, Cheadle | 2026-12-14 |
 | Wilmslow Handforth Extra - Petrol Filling Station | SK9 3PA | 145.9p | Tesco | Tesco Stores Ltd, Kiln Croft Lane, Handforth, Wilmslow | 2026-12-21 |
 | Cheadle Hulme SF Connect | SK8 7JL | 146.9p | BP | Church Road, Cheadle Hulme | 2026-12-17 |
-| Hazel Grove Esso Express | SK7 6DT | 146.9p | Esso | 99 Macclesfield Road, Stockport | 2026-12-22 |
-| Asda Hazel Grove Express Petrol | SK7 6AF | 147.9p | BP | Buxton Road, Stockport | 2026-12-16 |
-| Asda Royle Green Express Petrol | M22 4SY | 147.9p | BP | Longley Lane, Manchester | 2026-12-11 |
+| Hazel Grove Esso Express | SK7 6DT | 147.9p | Esso | 99 Macclesfield Road, Stockport | 2026-12-23 |
 | MFG Civic Centre | M22 5RG | 147.9p | BP | Rowlands Way, Manchester | 2026-12-19 |
 | MFG Hall Street | SK1 4DA | 147.9p | Shell | Hall Street, Offerton, Stockport | 2026-12-18 |
 | Rontec St Hildas | M22 4FW | 147.9p | Esso | Palatine Road, Manchester | 2026-12-08 |
 | Tgc - Styal Road | M22 5WX | 147.9p | Shell | Styal Road, Manchester | 2026-12-19 |
-| Asda Great Moor Express Petrol | SK2 6HA | 148.9p | Esso | 172-6 Buxton Road, Stockport | 2026-12-16 |
-| Asda Grosvenor Express Petrol | SK1 3UA | 148.9p | Esso | Wellington New Road, Stockport | 2026-12-16 |
 | BP Offerton green service station | SK2 5AU | 148.9p | BP | Offerton green service station, Marple road, Stockport | 2026-12-18 |
 | Airport City SF Connect | WA15 0AF | 149.9p | BP | 2B Sunbank Lane, Manchester | 2026-12-20 |
-| Asda Wilmslow Express Petrol | SK9 5EH | 149.9p | Asda | Hawthorne Street, Wilmslow | 2026-12-16 |
 | Shell Dean Row | SK9 2LN | 149.9p | Shell | Adlington Road, Wilmslow | 2026-12-22 |
 | The Tower Garage Ltd | SK9 7QB | 149.9p | The Tower Garage Ltd | Highams, Tower Buildings, Wilmslow Road, Alderley Edge, Sk9 7Qb, Alderley Edge | 2026-12-07 |
-| Wilmslow SF Connect | SK9 1HT | 149.9p | BP | Alderley Road, Wilmslow | 2026-12-18 |
-| Asda Altrincham Road Express Petrol | SK9 5NN | 151.9p | Texaco | Altrincham Road, Wilmslow | 2026-12-08 |
+| Asda Great Moor Express Petrol | SK2 6HA | 150.9p | Esso | 172-6 Buxton Road, Stockport | 2026-12-23 |
+| Asda Grosvenor Express Petrol | SK1 3UA | 150.9p | Esso | Wellington New Road, Stockport | 2026-12-23 |
+| Asda Hazel Grove Express Petrol | SK7 6AF | 150.9p | BP | Buxton Road, Stockport | 2026-12-23 |
+| Asda Royle Green Express Petrol | M22 4SY | 151.9p | BP | Longley Lane, Manchester | 2026-12-23 |
 | Macclesfield Hibel Rd Superstore - Petrol Filling Station | SK10 2AB | 152.9p | Tesco | Hibel Rd, Macclesfield | 2026-12-21 |
+| Asda Altrincham Road Express Petrol | SK9 5NN | 153.9p | Texaco | Altrincham Road, Wilmslow | 2026-12-23 |
 | Shell Little Waitrose Tytherington | SK10 2JJ | 153.9p | Shell | Manchester Road, Macclesfield | 2026-12-16 |
 | Shell Broken Cross | SK11 8TU | 156.9p | Shell | 147 147 Broken Cross, Macclesfield | 2026-12-22 |
-| Asda Macclesfield Express Petrol | SK11 9JR | 157.9p | Esso | Churchill Way, Macclesfield | 2026-12-14 |
 | Pexall service station Ltd | SK11 9PG | 157.9p | Gulf | Pexall Service Station, Chelford Road,  Henbury, Macclesfield | 2026-12-21 |
+| Asda Macclesfield Express Petrol | SK11 9JR | 158.9p | Esso | Churchill Way, Macclesfield | 2026-12-23 |
 <!-- PRICES:END -->
 
 ## How it works
