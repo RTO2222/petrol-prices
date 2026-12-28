@@ -9,7 +9,7 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-27. 30 stations._
+_Last checked: 2026-12-28. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
@@ -36,9 +36,9 @@ _Last checked: 2026-12-27. 30 stations._
 | Asda Great Moor Express Petrol | SK2 6HA | 150.9p | Esso | 172-6 Buxton Road, Stockport | 2026-12-23 |
 | Asda Grosvenor Express Petrol | SK1 3UA | 150.9p | Esso | Wellington New Road, Stockport | 2026-12-23 |
 | Asda Hazel Grove Express Petrol | SK7 6AF | 150.9p | BP | Buxton Road, Stockport | 2026-12-23 |
-| Asda Royle Green Express Petrol | M22 4SY | 151.9p | BP | Longley Lane, Manchester | 2026-12-23 |
 | Macclesfield Hibel Rd Superstore - Petrol Filling Station | SK10 2AB | 152.9p | Tesco | Hibel Rd, Macclesfield | 2026-12-21 |
 | Asda Altrincham Road Express Petrol | SK9 5NN | 153.9p | Texaco | Altrincham Road, Wilmslow | 2026-12-23 |
+| Asda Royle Green Express Petrol | M22 4SY | 153.9p | BP | Longley Lane, Manchester | 2026-12-27 |
 | Shell Little Waitrose Tytherington | SK10 2JJ | 153.9p | Shell | Manchester Road, Macclesfield | 2026-12-16 |
 | Shell Broken Cross | SK11 8TU | 156.9p | Shell | 147 147 Broken Cross, Macclesfield | 2026-12-22 |
 | Asda Macclesfield Express Petrol | SK11 9JR | 157.9p | Esso | Churchill Way, Macclesfield | 2026-12-24 |
