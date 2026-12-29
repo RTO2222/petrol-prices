@@ -9,7 +9,7 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2026-12-28. 30 stations._
+_Last checked: 2026-12-29. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
