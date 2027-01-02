@@ -9,15 +9,15 @@ The prices come from the UK Government Fuel Finder feed (The Motor Fuel Price (O
 ## Latest prices
 
 <!-- PRICES:START -->
-_Last checked: 2027-01-01. 30 stations._
+_Last checked: 2027-01-02. 30 stations._
 
 | Station | Postcode | Petrol E10 (p/litre) | Brand | Address | Price reported |
 |---|---|---|---|---|---|
 | Asda Stockport Express Petrol | SK2 7NR | 138.9p | Asda | 297-309 Buxton Road, Stockport | 2027-01-01 |
 | Asda Wilmslow Express Petrol | SK9 5EH | 141.9p | Asda | Hawthorne Street, Wilmslow | 2026-12-23 |
+| Sainsburys Hazel Grove | SK7 4AW | 141.9p | Sainsburys | London Road, Hazel Grove, Stockport | 2027-01-02 |
 | MFG Morrisons Cheadle Heath | SK3 0RL | 142.7p | Morrisons | Edgeley Road, Edgeley | 2026-12-14 |
 | Wilmslow SF Connect | SK9 1HT | 142.9p | BP | Alderley Road, Wilmslow | 2026-12-23 |
-| Sainsburys Hazel Grove | SK7 4AW | 143.9p | Sainsburys | London Road, Hazel Grove, Stockport | 2026-12-24 |
 | Shell Dean Row | SK9 2LN | 143.9p | Shell | Adlington Road, Wilmslow | 2026-12-24 |
 | Sainsburys Cheadle | SK8 3BB | 144.9p | Sainsburys | Wilmslow Road, Cheadle | 2026-12-17 |
 | Asda Altrincham Road Express Petrol | SK9 5NN | 145.9p | Texaco | Altrincham Road, Wilmslow | 2026-12-31 |
@@ -27,8 +27,8 @@ _Last checked: 2027-01-01. 30 stations._
 | Rontec St Hildas | M22 4FW | 145.9p | Esso | Palatine Road, Manchester | 2026-12-30 |
 | Wilmslow Handforth Extra - Petrol Filling Station | SK9 3PA | 145.9p | Tesco | Tesco Stores Ltd, Kiln Croft Lane, Handforth, Wilmslow | 2026-12-21 |
 | Cheadle Hulme SF Connect | SK8 7JL | 146.9p | BP | Church Road, Cheadle Hulme | 2026-12-17 |
+| Hazel Grove Esso Express | SK7 6DT | 146.9p | Esso | 99 Macclesfield Road, Stockport | 2027-01-01 |
 | The Tower Garage Ltd | SK9 7QB | 146.9p | The Tower Garage Ltd | Highams, Tower Buildings, Wilmslow Road, Alderley Edge, Sk9 7Qb, Alderley Edge | 2026-12-30 |
-| Hazel Grove Esso Express | SK7 6DT | 147.9p | Esso | 99 Macclesfield Road, Stockport | 2026-12-23 |
 | MFG Civic Centre | M22 5RG | 147.9p | BP | Rowlands Way, Manchester | 2026-12-19 |
 | MFG Hall Street | SK1 4DA | 147.9p | Shell | Hall Street, Offerton, Stockport | 2026-12-18 |
 | Tgc - Styal Road | M22 5WX | 147.9p | Shell | Styal Road, Manchester | 2026-12-19 |
